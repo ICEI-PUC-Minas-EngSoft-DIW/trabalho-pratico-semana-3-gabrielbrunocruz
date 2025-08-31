@@ -8,10 +8,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Gabriel Bruno da Cruz
+- Matricula: 897952
+- Proposta de projeto escolhida: Lugares e Experiências
+- Breve descrição sobre seu projeto: Site que tem o objetivo de apresentar uma visão turística e positiva sobre a cidade de Brumadinho por meio de indicações de lugares/eventos e experiências sobre uma cidade de cultura tao rica.
 
 
 ## Print do(s) wireframe(s) criado
